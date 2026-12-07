@@ -1,0 +1,23 @@
+# Dependencies & build
+node_modules/
+dist/
+coverage/
+*.tsbuildinfo
+
+# Env & secrets
+.env
+.env.*
+!.env.example
+
+# Logs & OS / editor junk
+*.log
+.DS_Store
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# Local-only files (not part of the project)
+CLAUDE.MD
+Assingment 1.docx
+.gemini/
+.impeccable/config.local.json

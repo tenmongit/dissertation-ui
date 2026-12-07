@@ -27,7 +27,7 @@ Existing edge–cloud placement tools optimise latency, cost or SLA. This one tr
 - Domain mapping: "projects" are **scenarios**, "tasks" are scenario entities (nodes, data objects, computational tasks), and analytics compares placement strategies.
 - Later it serves as the interface to the thesis prototype (thesis task 5, planned Oct–Dec 2027). The real optimiser (Python, PuLP / OR-Tools MILP and a heuristic) does not exist yet.
 - Deliverables around the app: GitHub repo, architecture diagram, project structure description, 5–7 page technical report, README, oral defense.
-- Language of deliverables: all written materials (report, README, diagrams, code comments) are in **English**. The oral defense is in **Russian**.
+- Language of deliverables: all written materials (report, README, diagrams, code comments) are in **English**. The oral defense is in **Russian**. The technical report is submitted as **PDF**.
 
 ## Capabilities and Constraints
 - Scenario management: CRUD for nodes (jurisdiction, capacity, resource cost, latency to users), data objects (sensitivity class: identifiable / pseudonymised / aggregated), and tasks (MIS workload, imaging analysis, AI training/inference, latency requirement).
@@ -40,8 +40,8 @@ Existing edge–cloud placement tools optimise latency, cost or SLA. This one tr
 - Undecided: user roles beyond a demo login, backend API contract with the future optimiser, deployment target.
 
 ## Evidence on Hand
-- [CLAUDE.MD](CLAUDE.MD): thesis context (topic, hypothesis, model concepts, baselines: Wang 2025, Rac & Brorsson 2024, Massa 2025 EdgeWise).
-- `Assingment 1.docx`: assignment brief and grading.
+- `CLAUDE.MD` (local only, not committed): thesis context (topic, hypothesis, model concepts, baselines: Wang 2025, Rac & Brorsson 2024, Massa 2025 EdgeWise).
+- `Assingment 1.docx` (local only, not committed): assignment brief and grading.
 - No real patient data, no real benchmark results, no users or testimonials. Data is synthetic only (Synthea-style or hand-made demo). Never present mock metrics as research findings.
 
 ## Product Principles
