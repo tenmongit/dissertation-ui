@@ -1,0 +1,28 @@
+{
+  "appName": "Data Placement",
+  "appTagline": "residency-aware",
+  "nav": {
+    "dashboard": "Overview",
+    "scenarios": "Scenarios",
+    "analytics": "Analytics",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "profile": "Profile"
+  },
+  "pages": {
+    "dashboard": "Overview",
+    "login": "Sign in",
+    "scenarios": "Scenarios",
+    "scenarioEditor": "Scenario editor",
+    "runResult": "Run result",
+    "analytics": "Analytics",
+    "notifications": "Notifications",
+    "settings": "Settings",
+    "profile": "Profile",
+    "notFound": "Page not found"
+  },
+  "placeholder": "This section is under construction.",
+  "backHome": "Back to overview",
+  "language": "Language",
+  "demoData": "Demo data: synthetic, not research results"
+}

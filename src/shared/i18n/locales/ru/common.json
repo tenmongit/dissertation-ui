@@ -1,0 +1,28 @@
+{
+  "appName": "Размещение данных",
+  "appTagline": "с учётом локализации",
+  "nav": {
+    "dashboard": "Обзор",
+    "scenarios": "Сценарии",
+    "analytics": "Аналитика",
+    "notifications": "Уведомления",
+    "settings": "Настройки",
+    "profile": "Профиль"
+  },
+  "pages": {
+    "dashboard": "Обзор",
+    "login": "Вход",
+    "scenarios": "Сценарии",
+    "scenarioEditor": "Редактор сценария",
+    "runResult": "Результат расчёта",
+    "analytics": "Аналитика",
+    "notifications": "Уведомления",
+    "settings": "Настройки",
+    "profile": "Профиль",
+    "notFound": "Страница не найдена"
+  },
+  "placeholder": "Раздел в разработке.",
+  "backHome": "На главную",
+  "language": "Язык",
+  "demoData": "Демо-данные: синтетические, не результаты исследования"
+}
